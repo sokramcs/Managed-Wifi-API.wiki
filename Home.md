@@ -1,1 +1,1 @@
-![Preview](https://imgur.com/a/DPzFDoy)
+![Preview](http://i63.tinypic.com/2rwxqn6.png)
